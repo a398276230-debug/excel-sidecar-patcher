@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "excel-sidecar-patcher"
+version = "0.1.0"
+description = "Token-efficient Excel reader, style sidecar extractor, and declarative JSON patcher built on Python + openpyxl."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "a398276230-debug", email = "249141590+a398276230-debug@users.noreply.github.com" },
+]
+dependencies = [
+  "openpyxl>=3.1.0",
+]
+keywords = ["excel", "openpyxl", "llm", "agent", "sidecar", "json-patch"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Office/Business :: Financial :: Spreadsheet",
+]
+
+[project.scripts]
+excel-sidecar-patcher = "excel_sidecar_patcher:main"
+
+[tool.setuptools]
+py-modules = ["excel_sidecar_patcher"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
